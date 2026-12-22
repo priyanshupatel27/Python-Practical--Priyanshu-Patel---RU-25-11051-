@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Python Programming Practical Submission
 
 - **Name:** Priyanshu Patel
@@ -29,3 +30,6 @@ Unit_5/  Q5_1_sales_cleaning_aggregation.py, Q5_2_student_performance_charts.py,
 ## Requirements
 
 Python 3.10+. Units 4 (NumPy) and 5 (Pandas, Matplotlib) need `pip install numpy pandas matplotlib`.
+=======
+# Python-Practical--Priyanshu-Patel---RU-25-11051-
+>>>>>>> 55526050345f1854587a273343a5b76ea91c1403
